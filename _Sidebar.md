@@ -26,8 +26,7 @@
 * [    - pico2wave](https://github.com/Suifu/kalliope/wiki/pico2wave)
 * [    - voicerss](https://github.com/Suifu/kalliope/wiki/voicerss)
 * [    - watson](https://github.com/Suifu/kalliope/wiki/watson)
-###  - Brain:
-* [  - brain.yml](https://github.com/Suifu/kalliope/wiki/brain)
+###  [  - Brain.yml](https://github.com/Suifu/kalliope/wiki/brain)
 ###  - Core signals:
 * [    - event](https://github.com/Suifu/kalliope/wiki/event)
 * [    - geolocation](https://github.com/Suifu/kalliope/wiki/geolocation)
@@ -49,9 +48,9 @@
 * [    - sleep](https://github.com/Suifu/kalliope/wiki/sleep)
 * [    - systemdate](https://github.com/Suifu/kalliope/wiki/systemdate)
 * [    - uri](https://github.com/Suifu/kalliope/wiki/uri)
-* [  - Community modules](https://github.com/Suifu/kalliope/wiki/community_modules)
-* [- CLI](https://github.com/Suifu/kalliope/wiki/cli)
-* [- API](https://github.com/Suifu/kalliope/wiki/rest_api)
+###  [  - Community modules](https://github.com/Suifu/kalliope/wiki/community_modules)
+###  [- CLI](https://github.com/Suifu/kalliope/wiki/cli)
+###  [- API](https://github.com/Suifu/kalliope/wiki/rest_api)
 ### - Contribuire:
 * [  - Core](https://github.com/Suifu/kalliope/wiki/core)
 * [  - Neuron](https://github.com/Suifu/kalliope/wiki/neuron)
