@@ -6,8 +6,7 @@
 * [- Getting-started](https://github.com/Suifu/kalliope/wiki/getting-started)
 ###  - Impostazioni:
 * [  - settings.yml](https://github.com/Suifu/kalliope/wiki/settings/settings)
-* [  - Trigger:
-* [    - Snowboy](https://github.com/Suifu/kalliope/wiki/settings/triggers/snowboy)
+* [  - Trigger: Snowboy](https://github.com/Suifu/kalliope/wiki/settings/triggers/snowboy)
 ###  - Player:
 * [    - mplayer](https://github.com/Suifu/kalliope/wiki/settings/players/mplayer)
 * [    - pyalsaaudio](https://github.com/Suifu/kalliope/wiki/settings/players/pyalsaaudio)
