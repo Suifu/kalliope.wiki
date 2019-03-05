@@ -1,6 +1,0 @@
-  - Home
-  - Installazione:
-    - "Raspberry"
-    - "Debian"
-    - "Ubuntu"
-  - Getting-started
