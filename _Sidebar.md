@@ -3,7 +3,7 @@
 * [  - Raspberry](https://github.com/Suifu/kalliope/wiki/raspbian)
 * [  - Debian](https://github.com/Suifu/kalliope/wiki/debian)
 * [  - Ubuntu](https://github.com/Suifu/kalliope/wiki/ubuntu)
-* [- Getting-started](https://github.com/Suifu/kalliope/wiki/getting-started)
+###  [- Getting-started](https://github.com/Suifu/kalliope/wiki/getting-started)
 ###  - Impostazioni:
 * [  - settings.yml](https://github.com/Suifu/kalliope/wiki/settings)
 * [  - Trigger: Snowboy](https://github.com/Suifu/kalliope/wiki/snowboy)
